@@ -337,17 +337,16 @@ public class ClientProxy extends CommonProxy {
 
         if (!listHasKey(soundID)) {
             PositionedSoundRecord s = PositionedSoundRecord.func_147673_a(new ResourceLocation(soundName));
-            playingMusic.add(new Pair<String, ISound>(soundID, s));
-            Minecraft.getMinecraft()
-                .getSoundHandler()
-                .stopSounds();
+            playingMusic.add(new Pair<>(soundID, s));
+
+//            Minecraft.getMinecraft()
+//                .getSoundHandler()
+//                .stopSounds();
             Minecraft.getMinecraft()
                 .getSoundHandler()
                 .playSound(s);
         }
     }
-
-    ResourceLocation villagerSkin = new ResourceLocation("essentialcraft", "textures/entities/magician.png");
 
     @SuppressWarnings("unchecked")
     @Override

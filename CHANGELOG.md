@@ -1,5 +1,21 @@
 # Essential Craft 3 Changelog
 
+## 4.7.5
+
+---
+
+### Added:
+- Hoanna portal activation sound
+- (Book of Knowledge) Clarification on artificial MRUCUs and the merging of them
+
+### Changed:
+- Players in creative mode cannot be longer damaged by corruption effects
+
+### Fixed:
+- (Crash) Holographic Projection fight music interfering with normal SoundManager life-cycle
+- Restored the EC-themed main menu
+- Hoanna portal unpredictable behavior
+
 ## 4.7.4
 
 ---

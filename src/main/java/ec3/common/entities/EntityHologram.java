@@ -3,6 +3,7 @@ package ec3.common.entities;
 import java.util.ArrayList;
 import java.util.List;
 
+import net.minecraft.client.audio.SoundManager;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityLiving;
 import net.minecraft.entity.SharedMonsterAttributes;
@@ -177,7 +178,6 @@ public class EntityHologram extends EntityLiving implements IBossDisplayData {
         if (this.posX != this.basePosX || this.posY != this.basePosY || this.posZ != this.basePosZ)
             this.setPositionAndRotation(basePosX, basePosY, basePosZ, rotationYaw, rotationPitch);
 
-        // EssentialCraftCore.proxy.stopSound("hologram");
         if (this.deathTime == 0) EssentialCraftCore.proxy.startSound("hologram", "essentialcraft:records.hologram");
         else EssentialCraftCore.proxy.stopSound("hologram");
 

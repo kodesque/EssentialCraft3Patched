@@ -43,6 +43,9 @@ dependencies {
     //ALPHA >
 //    devOnlyNonPublishable("curse.maven:dummycore-230103:2256966")
 
+//    devOnlyNonPublishable(rfg.deobf(project.files("libs/EssentialCraftv4.6.1710.63.jar")))
+//    devOnlyNonPublishable(rfg.deobf(project.files("libs/DummyCore1.13.jar")))
+
     devOnlyNonPublishable(rfg.deobf(project.files("libs/BaublesExpanded-2.2.21-GTNH.jar")))
     devOnlyNonPublishable(rfg.deobf(project.files("libs/Thaumcraft-1.7.10-4.2.3.5.jar")))
 }

@@ -10,7 +10,11 @@ import java.util.List;
 import java.util.Random;
 import java.util.Set;
 
+import ec3.client.mainmenu.CustomMainMenu;
+import ec3.common.blocks.BlockHoannaPortal;
 import net.minecraft.block.material.Material;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.gui.GuiMainMenu;
 import net.minecraft.enchantment.Enchantment;
 import net.minecraft.enchantment.EnchantmentHelper;
 import net.minecraft.entity.Entity;
@@ -50,6 +54,8 @@ import net.minecraft.util.AxisAlignedBB;
 import net.minecraft.util.DamageSource;
 import net.minecraft.util.MathHelper;
 import net.minecraftforge.client.event.FOVUpdateEvent;
+import net.minecraftforge.client.event.GuiOpenEvent;
+import net.minecraftforge.client.event.GuiScreenEvent;
 import net.minecraftforge.common.ForgeHooks;
 import net.minecraftforge.common.util.FakePlayer;
 import net.minecraftforge.event.AnvilUpdateEvent;
@@ -134,6 +140,16 @@ public class ECEventHandler {
     @SubscribeEvent
     public void serverTickEvent(ServerTickEvent event) {
         ECUtils.actionsTick();
+        BlockHoannaPortal.updateCooldowns();
+    }
+
+    @SubscribeEvent
+    public void onGuiOpen(GuiOpenEvent event) {
+        if (Config.useCustomMainMenu && event.gui instanceof GuiMainMenu) {
+            event.gui = new CustomMainMenu();
+        } else if (!(Config.useCustomMainMenu) && event.gui instanceof CustomMainMenu){
+            event.gui = new GuiMainMenu();
+        }
     }
 
     @SubscribeEvent

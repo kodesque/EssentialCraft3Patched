@@ -186,8 +186,8 @@ public class EssentialCraftCore {
         metadata.credits = "Author: Modbder; Patched by: Kodesque;";
         metadata.authorList = Arrays.asList(new String[] { "Modbder", "Kodesque" });
         metadata.description = "EssentialCraft 3 is a huge technomagical mod which adds a new energy system, MRU (Magical Radiation Unit), and various ways to harness it.";
-        metadata.url = "https://github.com/Modbder/EssentialCraft3";
-        metadata.updateUrl = "https://github.com/Modbder/EssentialCraft3";
+        metadata.url = "https://github.com/kodesque/EssentialCraft3Patched";
+        metadata.updateUrl = "https://github.com/kodesque/EssentialCraft3Patched";
         metadata.logoFile = "assets/essentialcraft/textures/special/logo.png";
     }
 }

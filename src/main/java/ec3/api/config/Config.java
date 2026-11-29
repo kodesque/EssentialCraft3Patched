@@ -116,6 +116,12 @@ public class Config implements IDummyConfig {
             "Mobs",
             false,
             "Is the hologram boss allowed to spawn in the overworld/nether/anything but Hoanna");
+
+        useCustomMainMenu = config.getBoolean(
+            "UseCustomMainMenu",
+            "Misc",
+            false,
+            "Will the EC-themed main menu used instead of a regular one");
     }
 
     public static int getIdForBlock(String name) {
@@ -149,6 +155,8 @@ public class Config implements IDummyConfig {
     public static int[] data_addedOreAmount;
     public static int oreGenAttempts;
     public static int eMRUCUGenAttempts;
+
+    public static boolean useCustomMainMenu;
 
     public static boolean allowPaleItemsInOtherRecipes;
 

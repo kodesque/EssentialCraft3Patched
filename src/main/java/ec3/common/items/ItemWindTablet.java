@@ -6,6 +6,7 @@ import ec3.common.blocks.BlockHoannaPortal;
 import ec3.utils.dummycore.utils.BlockPos;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockPortal;
+import net.minecraft.client.entity.EntityPlayerSP;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.init.Blocks;
 import net.minecraft.item.ItemStack;
@@ -89,6 +90,16 @@ public class ItemWindTablet extends ItemStoresMRUInNBT {
                         }
 
                         BlockHoannaPortal.makePortal(world, x, y, z);
+
+                        world.playSoundEffect(
+                            x,
+                            y,
+                            z,
+                            "essentialcraft:sound.portal",
+                            10F,
+                            0.1F + world.rand.nextFloat()
+                        );
+
                         return true;
                     }
                     else if (size1.isValid())
@@ -106,6 +117,16 @@ public class ItemWindTablet extends ItemStoresMRUInNBT {
                         }
 
                         BlockHoannaPortal.makePortal(world, x, y, z);
+
+                        world.playSoundEffect(
+                            x,
+                            y,
+                            z,
+                            "essentialcraft:sound.portal",
+                            10F,
+                            0.1F + world.rand.nextFloat()
+                        );
+
                         return true;
                     }
                 }

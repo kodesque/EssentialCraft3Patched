@@ -594,6 +594,7 @@ ec3.page.mru_12.txt=Here is a picture of a 100% balanced MRUCU. Yes, they exist 
 ec3.page.mru_13.txt=Usually MRUCUs will get their balance shifted to one or other side. There is another problem - you simply cannot SEE the MRUCUs! There are items, that allow you to see them, but you can't make them now. 
 ec3.page.mru_14.txt=However, you can HEAR MRUCUs! They make a little noise, that you can hear, if you listen carefully. If MRUCU is pretty big it will start corrupting the world around itself.|It is also known, that standing near MRUCUs without any protection may lead to some nasty effects...
 ec3.page.mru_15.txt=You can simply break those corruption blocks, just do not stand in them for too long! You can also MOVE MRUCUs using MRUCU Moving Wands. They break after some time too. To pull MRUCUs hold right click, and to push them also hold SHIFT.
+ec3.page.mru_16.txt=A noteworthy aspect of MRUCUs is that they can be created artificially - this is something you should pay attention for when working with magical machinery in the future. Smaller nodes are also naturally attracted by the large ones - they move towards them and merge after coming close enough.
 ec3.page.soulStone_0.txt=Every living thing has 'MRU Matrix'. This matrix cannot be seen or otherwise known of, and it serves as a protection from various MRU effects. However, there is a way to see the numeric representation of your matrix - the Soul Stone!
 ec3.page.soulStone_1.txt=To make a Soul Stone throw some emeralds on an emerald block.
 ec3.page.soulStone_2.txt=To make the soul stone read information bound it to yourself by right-clicking.
@@ -1386,6 +1387,26 @@ ec3.gun.txt.balance_1=Lens balance: Chaotic
 ec3.gun.txt.balance_2=Lens balance: Frozen
 ec3.gun.txt.balance_3=Lens balance: Magical
 ec3.gun.txt.balance_4=Lens balance: SHADE
+
+### ELEMENTAL SWORD
+#ec3.elementalSword.txt.attribute.primal=Primal attribute:
+#ec3.elementalSword.txt.attribute.second=Second attribute:
+#ec3.elementalSword.txt.attribute.primary=Primary
+#ec3.elementalSword.txt.attribute.secondary=Secondary
+
+ec3.elementalSword.txt.effect.damage=Damage
+ec3.elementalSword.txt.effect.slowness=Slowness
+ec3.elementalSword.txt.effect.poison=Poison
+ec3.elementalSword.txt.effect.lightning=Lightning
+ec3.elementalSword.txt.effect.weakness=Weakness
+ec3.elementalSword.txt.effect.speed=Speed Boost
+ec3.elementalSword.txt.effect.lifesteal=Life Steal
+ec3.elementalSword.txt.effect.hunger=Life Steal
+ec3.elementalSword.txt.effect.burning=Burning
+ec3.elementalSword.txt.effect.conjuring=Conjuring
+
+ec3.elementalSword.txt.modifier.greater=Greater
+ec3.elementalSword.txt.modifier.self=Self
 
 ### BUILDING WAND
 

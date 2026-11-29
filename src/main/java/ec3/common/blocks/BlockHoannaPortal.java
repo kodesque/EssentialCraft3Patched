@@ -1,16 +1,23 @@
 package ec3.common.blocks;
 
+import java.util.HashMap;
+import java.util.Iterator;
+import java.util.Map;
 import java.util.Random;
 
 import ec3.common.init.ECBlocks;
 import ec3.root.EssentialCraftCore;
+import ec3.utils.TeleporterHoanna;
 import ec3.utils.dummycore.utils.math.MathUtils;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockPortal;
 import net.minecraft.block.material.Material;
 import net.minecraft.client.renderer.texture.IIconRegister;
 import net.minecraft.entity.Entity;
+import net.minecraft.entity.player.EntityPlayer;
+import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraft.init.Blocks;
+import net.minecraft.server.MinecraftServer;
 import net.minecraft.util.ChunkCoordinates;
 import net.minecraft.util.Direction;
 import net.minecraft.util.IIcon;
@@ -19,8 +26,12 @@ import net.minecraft.world.World;
 import cpw.mods.fml.relauncher.Side;
 import cpw.mods.fml.relauncher.SideOnly;
 import ec3.api.config.Config;
+import net.minecraft.world.WorldServer;
+import net.minecraftforge.common.DimensionManager;
 
 public class BlockHoannaPortal extends net.minecraft.block.BlockPortal {
+
+    private static final Map<String, Integer> teleportCooldown = new HashMap<String, Integer>();
 
     public BlockHoannaPortal() {
         super();
@@ -36,13 +47,50 @@ public class BlockHoannaPortal extends net.minecraft.block.BlockPortal {
         this.blockIcon = p_149651_1_.registerIcon(this.getTextureName());
     }
 
-    public void onEntityCollidedWithBlock(World world, int x, int y, int z, Entity player) {
-        if (!world.isRemote) {
-            if (player.dimension == Config.dimensionID) {
-                player.travelToDimension(0);
+    public static void teleport(EntityPlayer entity, int toId) {
+
+            MinecraftServer minecraftserver = MinecraftServer.getServer();
+            WorldServer dim = minecraftserver.worldServerForDimension(toId);
+
+            ((EntityPlayerMP) entity).mcServer.getConfigurationManager().transferPlayerToDimension(
+                (EntityPlayerMP) entity,
+                toId,
+                new TeleporterHoanna(dim)
+            );
+    }
+
+    public static void updateCooldowns() {
+        Iterator<Map.Entry<String, Integer>> iterator =
+            teleportCooldown.entrySet().iterator();
+
+        while (iterator.hasNext()) {
+            Map.Entry<String, Integer> entry = iterator.next();
+
+            int ticks = entry.getValue() - 1;
+
+            if (ticks <= 0) {
+                iterator.remove();
             } else {
-                player.travelToDimension(Config.dimensionID);
+                entry.setValue(ticks);
             }
+        }
+    }
+
+    public void onEntityCollidedWithBlock(World world, int x, int y, int z, Entity entity) {
+        if (entity instanceof EntityPlayer && !world.isRemote) {
+            EntityPlayer player = (EntityPlayer) entity;
+
+            String name = player.getCommandSenderName();
+
+            if (teleportCooldown.containsKey(name)) {
+                return;
+            }
+
+            teleportCooldown.put(name, 100);
+            teleport(
+                player,
+                player.dimension == Config.dimensionID ? 0 : Config.dimensionID
+            );
         }
     }
 
