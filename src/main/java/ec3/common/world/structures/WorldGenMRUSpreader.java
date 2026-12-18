@@ -2,12 +2,12 @@ package ec3.common.world.structures;
 
 import java.util.Random;
 
-import ec3.utils.ChestContentCorrected;
 import net.minecraft.world.World;
 import net.minecraft.world.gen.feature.WorldGenerator;
 
 import ec3.common.init.ECBlocks;
 import ec3.common.init.ECItems;
+import ec3.utils.ChestContentCorrected;
 
 public class WorldGenMRUSpreader extends WorldGenerator {
 

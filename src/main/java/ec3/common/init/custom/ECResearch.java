@@ -212,20 +212,20 @@ public class ECResearch {
                             .setRecipe(ECUtils.findRecipeByIS(new ItemStack(ECItems.drops, 1, 4), 3))
                             .setText(StatCollector.translateToLocal("ec3.page.drops_5.txt")))
                     .appendPage(
-                        new PageEntry("ec3.page.drops_6")
-                            .setRecipe(ECUtils.findShapedVirtualRecipe(new ItemStack(ECItems.weak_elemental_axe, 1, 0))))
+                        new PageEntry("ec3.page.drops_6").setRecipe(
+                            ECUtils.findShapedVirtualRecipe(new ItemStack(ECItems.weak_elemental_axe, 1, 0))))
                     .appendPage(
-                        new PageEntry("ec3.page.drops_7")
-                            .setRecipe(ECUtils.findShapedVirtualRecipe(new ItemStack(ECItems.weak_elemental_hoe, 1, 0))))
+                        new PageEntry("ec3.page.drops_7").setRecipe(
+                            ECUtils.findShapedVirtualRecipe(new ItemStack(ECItems.weak_elemental_hoe, 1, 0))))
                     .appendPage(
-                        new PageEntry("ec3.page.drops_8")
-                            .setRecipe(ECUtils.findShapedVirtualRecipe(new ItemStack(ECItems.weak_elemental_pick, 1, 0))))
+                        new PageEntry("ec3.page.drops_8").setRecipe(
+                            ECUtils.findShapedVirtualRecipe(new ItemStack(ECItems.weak_elemental_pick, 1, 0))))
                     .appendPage(
-                        new PageEntry("ec3.page.drops_9")
-                            .setRecipe(ECUtils.findShapedVirtualRecipe(new ItemStack(ECItems.weak_elemental_shovel, 1, 0))))
+                        new PageEntry("ec3.page.drops_9").setRecipe(
+                            ECUtils.findShapedVirtualRecipe(new ItemStack(ECItems.weak_elemental_shovel, 1, 0))))
                     .appendPage(
-                        new PageEntry("ec3.page.drops_10")
-                            .setRecipe(ECUtils.findShapedVirtualRecipe(new ItemStack(ECItems.weak_elemental_sword, 1, 0))))
+                        new PageEntry("ec3.page.drops_10").setRecipe(
+                            ECUtils.findShapedVirtualRecipe(new ItemStack(ECItems.weak_elemental_sword, 1, 0))))
 
             )
             .apendDiscovery(

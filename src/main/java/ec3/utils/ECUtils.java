@@ -9,7 +9,6 @@ import java.util.Map.Entry;
 import java.util.Set;
 import java.util.UUID;
 
-import ec3.common.init.ECRecipes;
 import net.minecraft.block.Block;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.entity.player.EntityPlayerMP;
@@ -57,6 +56,7 @@ import ec3.api.world.IWorldEvent;
 import ec3.api.world.WorldEventLibrary;
 import ec3.common.entities.EntityMRUPresence;
 import ec3.common.init.ECPotions;
+import ec3.common.init.ECRecipes;
 import ec3.common.inventory.InventoryMagicFilter;
 import ec3.common.items.ItemBaublesWearable;
 import ec3.common.items.ItemBoundGem;
@@ -730,13 +730,13 @@ public class ECUtils {
     }
 
     public static ShapedOreRecipe findShapedVirtualRecipe(ItemStack searched) {
-            for (int i = 0; i < ECRecipes.VirtualRegistry.size(); ++i) {
-                ShapedOreRecipe recipe = ECRecipes.VirtualRegistry.get(i);
-                    ItemStack output = recipe.getRecipeOutput();
-                    if (ItemStack.areItemStackTagsEqual(output, searched) && output.isItemEqual(searched))
-                        return copyShapedOreRecipe(recipe);
-            }
-            return null;
+        for (int i = 0; i < ECRecipes.VirtualRegistry.size(); ++i) {
+            ShapedOreRecipe recipe = ECRecipes.VirtualRegistry.get(i);
+            ItemStack output = recipe.getRecipeOutput();
+            if (ItemStack.areItemStackTagsEqual(output, searched) && output.isItemEqual(searched))
+                return copyShapedOreRecipe(recipe);
+        }
+        return null;
     }
 
     public static ShapelessOreRecipe copyShapelessOreRecipe(ShapelessOreRecipe recipe) {

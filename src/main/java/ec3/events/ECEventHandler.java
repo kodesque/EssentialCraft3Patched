@@ -10,10 +10,7 @@ import java.util.List;
 import java.util.Random;
 import java.util.Set;
 
-import ec3.client.mainmenu.CustomMainMenu;
-import ec3.common.blocks.BlockHoannaPortal;
 import net.minecraft.block.material.Material;
-import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiMainMenu;
 import net.minecraft.enchantment.Enchantment;
 import net.minecraft.enchantment.EnchantmentHelper;
@@ -55,7 +52,6 @@ import net.minecraft.util.DamageSource;
 import net.minecraft.util.MathHelper;
 import net.minecraftforge.client.event.FOVUpdateEvent;
 import net.minecraftforge.client.event.GuiOpenEvent;
-import net.minecraftforge.client.event.GuiScreenEvent;
 import net.minecraftforge.common.ForgeHooks;
 import net.minecraftforge.common.util.FakePlayer;
 import net.minecraftforge.event.AnvilUpdateEvent;
@@ -101,6 +97,8 @@ import ec3.api.weapons.GunRegistry.ScopeMaterial;
 import ec3.api.world.IWorldEvent;
 import ec3.api.world.WorldEventLibrary;
 import ec3.client.gui.items.GuiResearchBook;
+import ec3.client.mainmenu.CustomMainMenu;
+import ec3.common.blocks.BlockHoannaPortal;
 import ec3.common.init.ECItems;
 import ec3.common.init.custom.ECResearch;
 import ec3.common.items.BaublesAccessory;
@@ -147,7 +145,7 @@ public class ECEventHandler {
     public void onGuiOpen(GuiOpenEvent event) {
         if (Config.useCustomMainMenu && event.gui instanceof GuiMainMenu) {
             event.gui = new CustomMainMenu();
-        } else if (!(Config.useCustomMainMenu) && event.gui instanceof CustomMainMenu){
+        } else if (!(Config.useCustomMainMenu) && event.gui instanceof CustomMainMenu) {
             event.gui = new GuiMainMenu();
         }
     }
@@ -436,7 +434,7 @@ public class ECEventHandler {
                 event.drops.add(
                     new ItemStack(
                         ECItems.genericItem,
-                        3 + event.harvester.worldObj.rand.nextInt(8 * (event.fortuneLevel + 1)),
+                        1 + event.harvester.worldObj.rand.nextInt(4 * (event.fortuneLevel + 1)),
                         51));
             }
         }

@@ -3,7 +3,6 @@ package ec3.common.entities;
 import java.util.ArrayList;
 import java.util.List;
 
-import net.minecraft.client.audio.SoundManager;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityLiving;
 import net.minecraft.entity.SharedMonsterAttributes;
@@ -307,13 +306,7 @@ public class EntityHologram extends EntityLiving implements IBossDisplayData {
                                     .getConfigurationManager()
                                     .func_152612_a(players.get(i1));
                                 if (p != null) {
-                                    EntityDivider d = new EntityDivider(
-                                        worldObj,
-                                        p.posX,
-                                        p.posY,
-                                        p.posZ,
-                                        damage,
-                                        this);
+                                    EntityDivider d = new EntityDivider(worldObj, p.posX, p.posY, p.posZ, damage, this);
                                     this.worldObj.spawnEntityInWorld(d);
                                 }
                             }

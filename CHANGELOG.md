@@ -1,5 +1,14 @@
 # Essential Craft 3 Changelog
 
+## 4.7.6
+
+---
+
+### Changed:
+- Unhardcoded Elemental Sword tooltips
+- Decreased the amount of Mithrilline Dust dropped by 4 times
+- Mithrilline Ingot crafting recipe: 4 Dust -> 1 Dust
+
 ## 4.7.5
 
 ---

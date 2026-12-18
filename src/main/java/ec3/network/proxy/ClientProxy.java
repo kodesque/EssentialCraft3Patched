@@ -339,9 +339,9 @@ public class ClientProxy extends CommonProxy {
             PositionedSoundRecord s = PositionedSoundRecord.func_147673_a(new ResourceLocation(soundName));
             playingMusic.add(new Pair<>(soundID, s));
 
-//            Minecraft.getMinecraft()
-//                .getSoundHandler()
-//                .stopSounds();
+            // Minecraft.getMinecraft()
+            // .getSoundHandler()
+            // .stopSounds();
             Minecraft.getMinecraft()
                 .getSoundHandler()
                 .playSound(s);

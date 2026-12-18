@@ -6,7 +6,6 @@ import java.util.Arrays;
 import net.minecraft.command.CommandHandler;
 import net.minecraft.creativetab.CreativeTabs;
 import net.minecraft.server.MinecraftServer;
-import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.common.config.Configuration;
 
 import org.apache.logging.log4j.Level;
@@ -69,8 +68,7 @@ public class EssentialCraftCore {
         modId = EssentialCraftCore.modid)
     public static CommonProxy proxy;
     public static Config cfg = new Config();
-    // TODO Do not forget to change the version number every git commit.
-    public static final String version = "4.7.2";
+    public static final String version = "4.7.6";
     public static final String modid = "essentialcraft";
     public static final String name = "EssentialCraft3 Patched";
     public static ModMetadata metadata;

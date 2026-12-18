@@ -1,9 +1,9 @@
 package ec3.utils;
 
+import java.util.Random;
+
 import net.minecraft.item.Item;
 import net.minecraft.util.WeightedRandomChestContent;
-
-import java.util.Random;
 
 public class ChestContentCorrected extends WeightedRandomChestContent {
 

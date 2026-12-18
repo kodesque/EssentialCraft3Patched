@@ -575,7 +575,8 @@ public class PlayerTickHandler {
                 if (e.ticksExisted % 200 == 0) ECUtils.requestSync(e);
                 if (e.ticksExisted % 1200 == 0) {
                     PlayerGenericData data = ECUtils.getData(e);
-                    if (e.worldObj.rand.nextInt(36000) <= data.getOverhaulDamage() && !event.player.capabilities.isCreativeMode) {
+                    if (e.worldObj.rand.nextInt(36000) <= data.getOverhaulDamage()
+                        && !event.player.capabilities.isCreativeMode) {
                         ArrayList<ICorruptionEffect> possibleEffects = new ArrayList<ICorruptionEffect>();
                         ArrayList<ICorruptionEffect> playerEffects = ArrayList.class.cast(data.getEffects());
                         ArrayList<ICorruptionEffect> costSelected = CorruptionEffectLibrary

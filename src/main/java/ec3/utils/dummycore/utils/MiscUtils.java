@@ -935,7 +935,9 @@ public class MiscUtils {
         } else {
             for (int i = 0; i < unbreakableBlocks.size(); ++i) {
                 BlockPos pos = unbreakableBlocks.get(i);
-                if (pos.x == x && pos.y == y && pos.z == z && pos.world.provider.dimensionId == w.provider.dimensionId) {
+                if (pos.x == x && pos.y == y
+                    && pos.z == z
+                    && pos.world.provider.dimensionId == w.provider.dimensionId) {
                     unbreakableBlocks.remove(pos);
                     break;
                 }

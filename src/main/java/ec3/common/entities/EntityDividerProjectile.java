@@ -18,13 +18,7 @@ public class EntityDividerProjectile extends EntitySnowball {
 
     protected void onImpact(MovingObjectPosition p_70184_1_) {
         if (p_70184_1_.typeOfHit == MovingObjectType.BLOCK) {
-            EntityDivider div = new EntityDivider(
-                this.worldObj,
-                this.posX,
-                this.posY,
-                this.posZ,
-                2,
-                this.getThrower());
+            EntityDivider div = new EntityDivider(this.worldObj, this.posX, this.posY, this.posZ, 2, this.getThrower());
             if (!this.worldObj.isRemote) this.worldObj.spawnEntityInWorld(div);
 
             this.setDead();

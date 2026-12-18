@@ -80,9 +80,9 @@ public class ECRecipes {
                 new ItemStack(ECItems.playerList, 1, 0),
                 new Object[] { Items.paper, new ItemStack(ECItems.bound_gem, 1, 0) }));
         GameRegistry.addRecipe(
-            new ShapedOreRecipe(
+            new ShapelessOreRecipe(
                 new ItemStack(ECItems.genericItem, 1, 50),
-                new Object[] { " I ", "ISI", " I ", 'I', "dustMithriline", 'S', "ingotThaumium" }));
+                new Object[] { "dustMithriline", "ingotThaumium" }));
 
         GameRegistry.addRecipe(
             new ShapedOreRecipe(
@@ -98,7 +98,8 @@ public class ECRecipes {
         GameRegistry.addRecipe(
             new ShapedOreRecipe(
                 new ItemStack(ECBlocks.darknessObelisk),
-                new Object[] { "VOV", "VMV", "VOV", 'V', ECBlocks.voidStone, 'O', gen(31), 'M', new ItemStack(ECItems.storage, 1, 4) }));
+                new Object[] { "VOV", "VMV", "VOV", 'V', ECBlocks.voidStone, 'O', gen(31), 'M',
+                    new ItemStack(ECItems.storage, 1, 4) }));
 
         GameRegistry.addRecipe(
             new ShapedOreRecipe(
@@ -687,7 +688,7 @@ public class ECRecipes {
         GameRegistry
             .addShapelessRecipe(new ItemStack(ECBlocks.weaponMaker, 1, 0), new ItemStack(ECBlocks.weaponMaker, 1, 3));
 
-        //here
+        // here
 
         VirtualRegistry.add(
             new ShapedOreRecipe(
@@ -697,13 +698,11 @@ public class ECRecipes {
         GameRegistry.addRecipe(
             new ShapedOreRecipe(
                 new ItemStack(ECItems.soulScriber, 1, 0),
-                new Object[] { "N", "Q", "S", 'N', Items.netherbrick, 'S', "stickWood", 'Q', Items.quartz })
-        );
+                new Object[] { "N", "Q", "S", 'N', Items.netherbrick, 'S', "stickWood", 'Q', Items.quartz }));
 
+        // here end
 
-        //here end
-
-        //here
+        // here
 
         VirtualRegistry.add(
             new ShapedOreRecipe(
@@ -726,7 +725,7 @@ public class ECRecipes {
                 new ItemStack(ECItems.wind_elemental_sword, 1, 0),
                 new Object[] { " D ", " D ", " S ", 'D', "gemWind", 'S', "stickWood" }));
 
-        //here break
+        // here break
 
         GameRegistry.addRecipe(
             new ShapedOreRecipe(
@@ -748,9 +747,9 @@ public class ECRecipes {
             new ShapedOreRecipe(
                 new ItemStack(ECItems.wind_elemental_sword, 1, 0),
                 new Object[] { "D", "D", "S", 'D', "gemWind", 'S', "stickWood" }));
-        //here end
+        // here end
 
-        //here
+        // here
         VirtualRegistry.add(
             new ShapedOreRecipe(
                 new ItemStack(ECItems.weak_elemental_hoe, 1, 0),
@@ -772,7 +771,7 @@ public class ECRecipes {
                 new ItemStack(ECItems.weak_elemental_sword, 1, 0),
                 new Object[] { " D ", " D ", " S ", 'D', "blockElemental", 'S', "stickWood" }));
 
-        //here break
+        // here break
 
         GameRegistry.addRecipe(
             new ShapedOreRecipe(
@@ -794,9 +793,9 @@ public class ECRecipes {
             new ShapedOreRecipe(
                 new ItemStack(ECItems.weak_elemental_sword, 1, 0),
                 new Object[] { "D", "D", "S", 'D', "blockElemental", 'S', "stickWood" }));
-        //here end
+        // here end
 
-        //here
+        // here
         VirtualRegistry.add(
             new ShapedOreRecipe(
                 new ItemStack(ECItems.elemental_hoe, 1, 0),
@@ -818,7 +817,7 @@ public class ECRecipes {
                 new ItemStack(ECItems.elemental_sword, 1, 0),
                 new Object[] { " D ", " D ", " S ", 'D', "resonatingCrystal", 'S', "stickWood" }));
 
-        //here break
+        // here break
 
         GameRegistry.addRecipe(
             new ShapedOreRecipe(
@@ -841,7 +840,7 @@ public class ECRecipes {
                 new ItemStack(ECItems.elemental_sword, 1, 0),
                 new Object[] { "D", "D", "S", 'D', "resonatingCrystal", 'S', "stickWood" }));
 
-        //here end
+        // here end
 
         GameRegistry.addRecipe(
             new ShapedOreRecipe(

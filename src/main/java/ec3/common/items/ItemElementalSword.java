@@ -39,23 +39,27 @@ import ec3.utils.dummycore.utils.MiscUtils;
 public class ItemElementalSword extends ItemSword implements IItemRequiresMRU {
 
     static ChatComponentTranslation effectDamage = new ChatComponentTranslation("ec3.elementalSword.txt.effect.damage");
-    static ChatComponentTranslation effectSlowness = new ChatComponentTranslation("ec3.elementalSword.txt.effect.slowness");
+    static ChatComponentTranslation effectSlowness = new ChatComponentTranslation(
+        "ec3.elementalSword.txt.effect.slowness");
     static ChatComponentTranslation effectPoison = new ChatComponentTranslation("ec3.elementalSword.txt.effect.poison");
-    static ChatComponentTranslation effectLightning = new ChatComponentTranslation("ec3.elementalSword.txt.effect.lightning");
-    static ChatComponentTranslation effectWeakness = new ChatComponentTranslation("ec3.elementalSword.txt.effect.weakness");
+    static ChatComponentTranslation effectLightning = new ChatComponentTranslation(
+        "ec3.elementalSword.txt.effect.lightning");
+    static ChatComponentTranslation effectWeakness = new ChatComponentTranslation(
+        "ec3.elementalSword.txt.effect.weakness");
     static ChatComponentTranslation effectSpeed = new ChatComponentTranslation("ec3.elementalSword.txt.effect.speed");
-    static ChatComponentTranslation effectLifesteal = new ChatComponentTranslation("ec3.elementalSword.txt.effect.lifesteal");
-    static ChatComponentTranslation effectHungen = new ChatComponentTranslation("ec3.elementalSword.txt.effect.hunger");
-    static ChatComponentTranslation effectBurning = new ChatComponentTranslation("ec3.elementalSword.txt.effect.burning");
-    static ChatComponentTranslation effectConjuring = new ChatComponentTranslation("ec3.elementalSword.txt.effect.conjuring");
+    static ChatComponentTranslation effectLifesteal = new ChatComponentTranslation(
+        "ec3.elementalSword.txt.effect.lifesteal");
+    static ChatComponentTranslation effectHunger = new ChatComponentTranslation("ec3.elementalSword.txt.effect.hunger");
+    static ChatComponentTranslation effectBurning = new ChatComponentTranslation(
+        "ec3.elementalSword.txt.effect.burning");
+    static ChatComponentTranslation effectConjuring = new ChatComponentTranslation(
+        "ec3.elementalSword.txt.effect.conjuring");
 
-    static ChatComponentTranslation modifierGreater = new ChatComponentTranslation("ec3.elementalSword.txt.modifier.greater");
+    static ChatComponentTranslation modifierGreater = new ChatComponentTranslation(
+        "ec3.elementalSword.txt.modifier.greater");
     static ChatComponentTranslation modifierSelf = new ChatComponentTranslation("ec3.elementalSword.txt.modifier.self");
 
-//    ChatComponentTranslation attributePrima = new ChatComponentTranslation("ec3.elementalSword.txt.modifier.self");
-//    ChatComponentTranslation modifierSelf = new ChatComponentTranslation("ec3.elementalSword.txt.modifier.self");
-//    ChatComponentTranslation modifierSelf = new ChatComponentTranslation("ec3.elementalSword.txt.modifier.self");
-//    ChatComponentTranslation modifierSelf = new ChatComponentTranslation("ec3.elementalSword.txt.modifier.self");
+    ChatComponentTranslation attributePrima = new ChatComponentTranslation("ec3.elementalSword.txt.modifier.self");
 
     int maxMRU = 5000;
     static Random rand = new Random(8192L);
@@ -458,16 +462,16 @@ public class ItemElementalSword extends ItemSword implements IItemRequiresMRU {
             ret.add(effectLightning.getFormattedText());
         }
         if (allEmbers.contains("chaos") && allEmbers.contains("magic")) {
-            ret.add("Damage +6");
+            ret.add(effectDamage.getFormattedText() + " +6");
         }
         if (allEmbers.contains("chaos") && allEmbers.contains("flame")) {
-            ret.add("Damage +4");
+            ret.add(effectDamage.getFormattedText() + " +4");
         }
         if (allEmbers.contains("common") && allEmbers.contains("corruption")) {
-            ret.add("Weakness");
+            ret.add(effectWeakness.getFormattedText());
         }
         if (allEmbers.contains("common") && allEmbers.contains("crystal")) {
-            ret.add("Damage +3");
+            ret.add(effectDamage.getFormattedText() + " +3");
         }
         if (allEmbers.contains("common") && allEmbers.contains("divine")) {
             ret.add("Damage Boost");
@@ -476,41 +480,41 @@ public class ItemElementalSword extends ItemSword implements IItemRequiresMRU {
             ret.add("Speed Boost");
         }
         if (allEmbers.contains("common") && allEmbers.contains("flame")) {
-            ret.add("Damage +11");
+            ret.add(effectDamage.getFormattedText() + " +11");
         }
         if (allEmbers.contains("corruption") && allEmbers.contains("crystal")) {
-            ret.add("Lifesteal");
+            ret.add(effectLifesteal.getFormattedText());
         }
         if (allEmbers.contains("corruption") && allEmbers.contains("divine")) {
-            ret.add("Damage Self");
-            ret.add("Greater Hunger");
+            ret.add(effectDamage.getFormattedText() + " " + modifierSelf.getFormattedText());
+            ret.add(modifierGreater.getFormattedText() + " " + modifierGreater.getFormattedText());
         }
         if (allEmbers.contains("corruption") && allEmbers.contains("magic")) {
-            ret.add("Greater Lifesteal");
+            ret.add(modifierGreater.getFormattedText() + " " + effectLifesteal.getFormattedText());
         }
         if (allEmbers.contains("corruption") && allEmbers.contains("flame")) {
-            ret.add("Damage +5");
+            ret.add(effectDamage.getFormattedText() + " +5");
         }
         if (allEmbers.contains("crystal") && allEmbers.contains("divine")) {
-            ret.add("Damage +9");
+            ret.add(effectDamage.getFormattedText() + " +9");
         }
         if (allEmbers.contains("crystal") && allEmbers.contains("magic")) {
-            ret.add("Damage +7");
+            ret.add(effectDamage.getFormattedText() + " +7");
         }
         if (allEmbers.contains("crystal") && allEmbers.contains("flame")) {
-            ret.add("Greater Speed Boost");
+            ret.add(modifierGreater.getFormattedText() + " " + effectSpeed.getFormattedText());
         }
         if (allEmbers.contains("magic") && allEmbers.contains("flame")) {
-            ret.add("Damage +6");
+            ret.add(effectDamage.getFormattedText() + " +6");
         }
 
-        //adding the missing ones
+        // adding the missing ones
         if (allEmbers.contains("flame") && allEmbers.contains("divine")) {
-            ret.add("Burning");
+            ret.add(effectBurning.getFormattedText());
         }
 
         if (allEmbers.contains("magic") && allEmbers.contains("divine")) {
-            ret.add("Conjuring");
+            ret.add(effectConjuring.getFormattedText());
         }
 
         return ret;

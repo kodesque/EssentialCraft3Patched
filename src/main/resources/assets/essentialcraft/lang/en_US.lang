@@ -1389,10 +1389,10 @@ ec3.gun.txt.balance_3=Lens balance: Magical
 ec3.gun.txt.balance_4=Lens balance: SHADE
 
 ### ELEMENTAL SWORD
-#ec3.elementalSword.txt.attribute.primal=Primal attribute:
-#ec3.elementalSword.txt.attribute.second=Second attribute:
-#ec3.elementalSword.txt.attribute.primary=Primary
-#ec3.elementalSword.txt.attribute.secondary=Secondary
+ec3.elementalSword.txt.attribute.primal=Primal attribute:
+ec3.elementalSword.txt.attribute.second=Second attribute:
+ec3.elementalSword.txt.attribute.primary=Primary
+ec3.elementalSword.txt.attribute.secondary=Secondary
 
 ec3.elementalSword.txt.effect.damage=Damage
 ec3.elementalSword.txt.effect.slowness=Slowness
