@@ -42,7 +42,7 @@ Also features a new dimension and a unique boss!
 - Fixed Soul/demonic/wind pentacles being destroyed when broken with hand
 - Fixed Divider's Gun spheres dealing damage to the attacker
 - Fixed all ool recipes being center-locked
-- Fixed (Book of Knowledge) Soul Scriber recipe being displayed incorrectly
+- Fixed Soul Scriber recipe being displayed incorrectly
 - Fixed Holographic Projection fight music interfering with normal SoundManager life-cycle
 - Fixed Hoanna portal unpredictable behavior
 ### Assets changes
@@ -116,7 +116,6 @@ Also features a new dimension and a unique boss!
 ### Removed features
 - Removed flickering creative tab icons; replaced them with simple items.
 - Removed custom font from the Book of Knowledge; now uses the default Minecraft font.
-- Removed alternative Main Menu GUIs.
 - Removed automatic version checker; not needed with Curseforge/Modrinth
 - Removed WAILA compatibility; planned to be rewritten.
 - Removed ru_RU.lang; planned to be rewritten.
